@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: smeserver-manager Xtgeoip module\n"
+"POT-Creation-Date: 2026-11-26 11:03+0000\n"
+"PO-Revision-Date: 2026-11-26 11:03+0000\n"
+"Last-Translator: unassigned\n"
+"Language-Team: unassigned\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. You are choosing a particular country filtering for this service
+msgid "xtg_ADD_DESC"
+msgstr ""
+
+#. Add or modify a per service filtering
+msgid "xtg_ADD_SERVICE"
+msgstr ""
+
+#. Blacklist
+msgid "xtg_BADCOUNTRIES"
+msgstr ""
+
+#. xtg_CANT_FIND_SERV
+msgid "xtg_CANT_FIND_SERV"
+msgstr ""
+
+#. List
+msgid "xtg_CNTRY_LIST"
+msgstr ""
+
+#. Country codes
+msgid "xtg_COUNTRY_LIST"
+msgstr ""
+
+#. <ul><li>Click here to see a <b>list of available country codes</b></li></ul> 
+msgid "xtg_COUNTRY_LIST_DESCRIPTION"
+msgstr ""
+
+#.  <h2> New Services selection</h2>\n<ul><li>Select here among the other services not yet managed individually.\n</li><li>You may select one or more elements. Generally <b>enabled and public</b> ones.</li></ul> 
+msgid "xtg_DESC_AVAILABLE_SERVICES"
+msgstr ""
+
+#. List of country codes (uppercase et comma-separated).
+msgid "xtg_DESC_BADCOUNTRIES"
+msgstr ""
+
+#. Should filtering by country of origin be activated ?
+msgid "xtg_DESC_GEOIP"
+msgstr ""
+
+#. Choose if you want to have the general filter to apply to all incoming connections or if you do not want to filter ports already defined with a specific service rule. This would allow you to have a service less restricted than the general rule if you enable this.
+msgid "xtg_DESC_OTHERS"
+msgstr ""
+
+#. The following option allow to chose if you want reject visitors from the country list (==) which is the default behaviour, or if you want to only let them in (!=).
+msgid "xtg_DESC_REVERSE_MATCH"
+msgstr ""
+
+#. GeoIP table is updated every week, but you can ...
+msgid "xtg_DESC_UPDATE"
+msgstr ""
+
+#. End of code list
+msgid "xtg_END_OF_CODES"
+msgstr ""
+
+#. End of Statistics
+msgid "xtg_END_OF_STATS"
+msgstr ""
+
+#. Too many countries chosen: %1
+msgid "xtg_ERROR_COUNTRY_MAX"
+msgstr ""
+
+#. Country code(s) does not exist on the server: %1
+msgid "xtg_ERROR_COUNTRY_NOT_EXIST"
+msgstr ""
+
+#. Filtering chain XTGeoIP is not in use. GeoIP based filtering is <b>inactive</b>
+msgid "xtg_ERROR_FILTER_CHAIN_MISSING"
+msgstr ""
+
+#. GEOIP license key unavailable. Downloading is <b>inactive</b>
+msgid "xtg_ERROR_LICENSE_KEY"
+msgstr ""
+
+#. Module xt_geoip is missing. GeoIP based filtering is <b>inactive</b>
+msgid "xtg_ERROR_MISSING_MODULE"
+msgstr ""
+
+#.  <font color=\"red\">GEOIP filtering is <b>inactive</b></font> (iptables) 
+msgid "xtg_ERROR_STATUS_GEOIP"
+msgstr ""
+
+#. Module xt_geoip not loaded. GeoIP based filtering is <b>inactive</b>
+msgid "xtg_ERROR_UNLOADED_MODULE"
+msgstr ""
+
+#. There was an error while updating xt_geoip.
+msgid "xtg_ERROR_UPDATING"
+msgstr ""
+
+#. xtg_ERROR_WHILE_DELETING_SERVICE
+msgid "xtg_ERROR_WHILE_DELETING_SERVICE"
+msgstr ""
+
+#. F2b banned
+msgid "xtg_F2B_LIST"
+msgstr ""
+
+#. <ul><li>Click here to see the statistics of the connections banned by fail2ban</li></ul> 
+msgid "xtg_F2B_LIST_DESCRIPTION"
+msgstr ""
+
+#. XTABLES-ADDONS Administration<br>GeoIP
+msgid "xtg_FORM_TITLE"
+msgstr ""
+
+#. xtg_INVALID_CODES_LIST
+msgid "xtg_INVALID_CODES_LIST"
+msgstr ""
+
+#. Invalid type of statistics
+msgid "xtg_INVALID_STATS_TYPE"
+msgstr ""
+
+#. Filtered
+msgid "xtg_IPT_LIST"
+msgstr ""
+
+#. <ul><li>Click here to see the statistics of the prevented connections</li></ul> 
+msgid "xtg_IPT_LIST_DESCRIPTION"
+msgstr ""
+
+#. Available Services
+msgid "xtg_LABEL_AVAILABLE_SERVICES"
+msgstr ""
+
+#. New country codes to be used :
+msgid "xtg_LABEL_BADCOUNTRIES"
+msgstr ""
+
+#. Current list of banished country codes : 
+msgid "xtg_LABEL_BADCOUNTRIES_STATUS"
+msgstr ""
+
+#. Country codes : 
+msgid "xtg_LABEL_COUNTRY_LIST"
+msgstr ""
+
+#. Last update of GeoIP table :
+msgid "xtg_LABEL_DATE_UPDATE_STATUS"
+msgstr ""
+
+#. GEOIP filtering desired : 
+msgid "xtg_LABEL_GEOIP"
+msgstr ""
+
+#. Current GEOIP filtering : 
+msgid "xtg_LABEL_GEOIP_STATUS"
+msgstr ""
+
+#. General filter only for services without rules
+msgid "xtg_LABEL_OTHERS"
+msgstr ""
+
+#. Reject if
+msgid "xtg_LABEL_REVERSE_MATCH"
+msgstr ""
+
+#. Service name : 
+msgid "xtg_LABEL_SERVICE"
+msgstr ""
+
+#. Service codes : 
+msgid "xtg_LABEL_SERVICE_LIST"
+msgstr ""
+
+#. List of rejected country codes for the service : 
+msgid "xtg_LABEL_SERV_BADCOUNTRIES_STATUS"
+msgstr ""
+
+#. Force the update of GeoIP table :
+msgid "xtg_LABEL_UPDATE"
+msgstr ""
+
+#. No change... no update !
+msgid "xtg_NO_CHANGE"
+msgstr ""
+
+#. No services.
+msgid "xtg_NO_SERVICES"
+msgstr ""
+
+#. Services
+msgid "xtg_PER_SERVICE_GEOIP"
+msgstr ""
+
+#. You are deleting a filtering by service. The general filtering will then apply.
+msgid "xtg_REMOVE_DESC"
+msgstr ""
+
+#. Delete a per service filtering
+msgid "xtg_REMOVE_SERVICE"
+msgstr ""
+
+#. Per service filtering for Xtables GeoIP
+msgid "xtg_SERVICE_DESCRIPTION"
+msgstr ""
+
+#. <ul><li>If you want different filtering based on services</li></ul>
+msgid "xtg_SERVICE_DESCRIPTION2"
+msgstr ""
+
+#. <ul><li>Click here to select <b>new </b>services among an <b>available services list</b></li></ul> 
+msgid "xtg_SERVICE_LIST_DESCRIPTION"
+msgstr ""
+
+#. Successful change... Now IP filtering takes into account the new services list.
+msgid "xtg_SERVICE_SUCCESS"
+msgstr ""
+
+#. List
+msgid "xtg_SERV_LIST"
+msgstr ""
+
+#. Unfiltered service.
+msgid "xtg_SERV_NOT_BAN"
+msgstr ""
+
+#. SSH errors
+msgid "xtg_SSH_LIST"
+msgstr ""
+
+#. <ul><li>Click here to see the statistics of SSH errors for non blocked access</li></ul> 
+msgid "xtg_SSH_LIST_DESCRIPTION"
+msgstr ""
+
+#. <HR class=\"sme-copyrightbar\"> <h3>Statistics for Xt_GeoIP</h3><ul>\n<li>For 3 periods : Day, Week and Month</li>\n<li>Banned Ips by country sorted by number</li>\n<li>Ssh errors by country sorted by number</li>\n<li>Fail2ban banned IPs by country sorted by number</li>\n</ul><p><i>XX means Country not found !</i></p> 
+msgid "xtg_STATS_DESCRIPTION"
+msgstr ""
+
+#. Statistics generated
+msgid "xtg_STATS_GENERATED"
+msgstr ""
+
+#. Successful change... Now IP filtering takes into account the countries entered.
+msgid "xtg_SUCCESS"
+msgstr ""
+
+#. Per service filtering successfully deleted... New filtering taken into account.
+msgid "xtg_SUCCESSFULLY_DELETED_SERVICE"
+msgstr ""
+
+#.  <ul><li>IP filtering can be enabled or disabled with the appropriate button</li>\n<li>Codes of the countries to be banished can be entered in the corresponding field</li>\n<li>An immediate update of the table can be requested here</li></ul>\n<p><i>Be careful not to ban the IP addresses needed to run your server !</i></p> 
+msgid "xtg_XT_GEOIP_STATUS_DESCRIPTION"
+msgstr ""

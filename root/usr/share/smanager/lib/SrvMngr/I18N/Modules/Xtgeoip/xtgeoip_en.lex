@@ -67,3 +67,9 @@
 'xtg_ERROR_MISSING_MODULE' => 'Module xt_geoip is missing. GeoIP based filtering is <b>inactive</b>',
 'xtg_ERROR_UNLOADED_MODULE' => 'Module xt_geoip not loaded. GeoIP based filtering is <b>inactive</b>',
 'xtg_ERROR_FILTER_CHAIN_MISSING' => 'Filtering chain XTGeoIP is not in use. GeoIP based filtering is <b>inactive</b>',
+
+# --- keys below auto-added by lex-to-po.pl: found via l()/maketext() in
+# controller/templates but missing from this file. Please verify wording. ---
+'xtg_CANT_FIND_SERV' => 'xtg_CANT_FIND_SERV',  # AUTO-ADDED, needs review -- found at Xtgeoip.pm:498, Xtgeoip.pm:528
+'xtg_ERROR_WHILE_DELETING_SERVICE' => 'xtg_ERROR_WHILE_DELETING_SERVICE',  # AUTO-ADDED, needs review -- found at Xtgeoip.pm:493
+'xtg_INVALID_CODES_LIST' => 'xtg_INVALID_CODES_LIST',  # AUTO-ADDED, needs review -- found at Xtgeoip.pm:363
