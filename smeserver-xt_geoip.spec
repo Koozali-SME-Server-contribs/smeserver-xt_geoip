@@ -35,7 +35,7 @@ smserver rpm to setup database, update and configuration for xt_geoip module wit
 
 %prep
 %setup
-# tmp Add in po files before new source archive
+# tmp fix before new source archive
 rm -rf root/etc/e-smith/events/bootstrap-console-save/templates2expand
 rm -rf root/etc/e-smith/events/console-save/templates2expand
 rm -rf root/etc/e-smith/events/xt_geoip-modify/templates2expand/usr
@@ -43,26 +43,6 @@ rm -rf root/etc/e-smith/events/xt_geoip-update/templates2expand/usr
 
 %build
 perl createlinks
-# And compile the po files for easy interpretation by I18N in server manager
-for potfile in root/usr/share/smanager/lib/SrvMngr/I18N/po/*/*.pot;
-do
-    #echo "potfile:"$potfile
-    moddir=$(dirname "$potfile")
-    module=$(basename "$potfile" .pot)
-	moduleLC=$(echo "$module" | tr 'A-Z' 'a-z')
-    #echo "moddir:"$moddir" module:"$module" moduleLC:"$moduleLC
-    for pofile in $moddir/*.po; do
-        [ -e "$pofile" ] || continue
-        echo "pofile:"${pofile}
-        lang=$(basename "$pofile" .po)
-        #echo "lang:"$lang
-        install -d "${moddir}/${lang}/LC_MESSAGES"
-        #mkdir -p "${moddir}/${lang}/LC_MESSAGES"
-        msgfmt --check -o "${moddir}/${lang}/LC_MESSAGES/${moduleLC}.mo" "$pofile"
-        echo "module:"$(find "${moddir}/${lang}" -name '*.mo')
-    done
-done
-
 
 %install
 rm -rf $RPM_BUILD_ROOT
@@ -106,20 +86,20 @@ rm -rf %{name}-%{version}
 - Correct perl structure for get_stat_geoip [SME: 13838]
 
 * Tue Nov 17 2026 Jean-Philippe Pialasse <jpp@koozali.org> 1.3.1-40.sme
-- Add in po files module and db detection [SME: 13838]
+- fix module and db detection [SME: 13838]
 
 * Wed Jul 08 2026 John Crisp <jcrisp@safeandsoundit.co.uk> 1.3.1-38.sme
 - Fix ulog references [SME: 12418]
 
 * Fri Jun 26 2026 Jean-Philippe Pialasse <jpp@koozali.org> 1.3.1-37.sme
-- Add in po files service reverse match (!=) config screen mismatch
+- fix service reverse match (!=) config screen mismatch
 
 * Sun Jun 21 2026 Jean-Philippe Pialasse <jpp@koozali.org> 1.3.1-36.sme
 - add ability to block UDP service [SME: 12418]
 - also display TCPPorts and UDPPorts
 
 * Sun Jun 21 2026 Jean-Philippe Pialasse <jpp@koozali.org> 1.3.1-35.sme
-- Add in po files missing imap(s) pop3(s) and other subservices [SME: 13614]
+- fix missing imap(s) pop3(s) and other subservices [SME: 13614]
 
 * Sun Jun 21 2026 Zsolt Vasarhelyi <zsoltv@koozali.org> 1.3.1-34.sme
 - Also list services now definded in DB as configuration [SME: 13614]
@@ -177,7 +157,7 @@ rm -rf %{name}-%{version}
 - Edit SM2 Menu entry to conform to new arrangements [SME: 12493]
 
 * Wed Feb 15 2023 Michel Begue <mab974@misouk.com> 1.3.1-19.sme
-- Add in po files module not loaded after update [SME: 10793]
+- fix module not loaded after update [SME: 10793]
 
 * Wed Jan 11 2023 Michel Begue <mab974@misouk.com> 1.3.1-18.sme
 - add a message if module xt_geoip is missing or not loaded [SME: 12291]
@@ -190,20 +170,20 @@ rm -rf %{name}-%{version}
 - add fail2ban stats [SME: 12098]
 
 * Mon Jul 11 2022 Michel Begue <mab974@misouk.com> 1.3.1-15.sme
-- Add in po files logs date test [SME: 12097]
+- fix logs date test [SME: 12097]
 
 * Thu Jul 07 2022 Michel Begue <mab974@misouk.com> 1.3.1-14.sme
 - add xt_geoip to backup list [SME: 12029]
 - archive and clean up  Ip & Country bases [SME: 10863]
 
 * Wed Mar 09 2022 Michel Begue <mab974@misouk.com> 1.3.1-13.sme
-- Add in po files Other and Reverse parameters for SM2 [SME: 11887]
+- fix Other and Reverse parameters for SM2 [SME: 11887]
 
 * Fri Jan 07 2022 Brian Read <brianr@bjsystems.co.uk> 1.3.1-12.sme
 - Add-class-to-div-for-AdminLTE [SME: 11839]
 
 * Fri Oct 29 2021 Michel Begue <mab974@misouk.com> 1.3.1-11.sme
-- Add in po files multiple_rpm_owners [SME: 11676]
+- fix multiple_rpm_owners [SME: 11676]
 - add event for smeserver-manager
 - delete expand-template for update_base
 
@@ -260,7 +240,7 @@ rm -rf %{name}-%{version}
 
 * Mon Sep 30 2019 Michel Begue <mab974@gmail.com> 1.0.1-19.sme
 - add country code list [SME: 10791]
-- Add in po files stats SSH errors [SME: 10807]
+- fix stats SSH errors [SME: 10807]
 - improved panel [SME: 10788]
 
 * Sat Sep 21 2019 Jean-Philipe Pialasse <tests@pialasse.com> 1.0.1-18.sme
@@ -268,7 +248,7 @@ rm -rf %{name}-%{version}
 - no email from log analysis by default [SME: 10797]
 
 * Sun Jul 28 2019 Jean-Philipe Pialasse <tests@pialasse.com> 1.0.1-17.sme
-- Add in po files empty global filter disable all geoip iptables rules [SME: 10794]
+- fix empty global filter disable all geoip iptables rules [SME: 10794]
 - tidy masq templates for xt geoip [SME: 10794]
 
 * Wed Jul 24 2019 Jean-Philipe Pialasse <tests@pialasse.com> 1.0.1-16.sme
@@ -280,7 +260,7 @@ rm -rf %{name}-%{version}
 - remove A1 forced as default and allow empty filter [SME: 10785]
 
 * Sun Jul 21 2019 Jean-Philipe Pialasse <tests@pialasse.com> 1.0.1-13.sme
-- Add in po files network lock out on adjust [SME: 10760]
+- fix network lock out on adjust [SME: 10760]
   this arised on initial install with a simple masq adjust
   or if XT_geoip is disbaled on any masq restart or adjust
 
@@ -298,9 +278,9 @@ rm -rf %{name}-%{version}
 - expand /etc/crontab on update
 
 * Mon Feb 18 2019 Jean-Philipe Pialasse <tests@pialasse.com> 1.0.1-6.sme
-- Add in po files unable to load iptables rules [SME: 10739]
-  Add in po files warning localtime
-  Add in po files warning "enabled" isn't numeric in numeric eq (==)
+- fix unable to load iptables rules [SME: 10739]
+  fix warning localtime
+  fix warning "enabled" isn't numeric in numeric eq (==)
 
 * Wed Feb 06 2019 Jean-Philipe Pialasse <tests@pialasse.com> 1.0.1-5.sme
 - first import to SME buildsys
